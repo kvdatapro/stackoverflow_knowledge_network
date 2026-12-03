@@ -1,0 +1,6 @@
+question_id,title,body,owner_user_id,owner_display_name,score,view_count,answer_count,tags,creation_date
+101,How to recall variable in Python?,Need to recall state,1,Alice,3,50,2,python,1600000000
+102,Explain generator concepts,Please explain how yield works,2,Bob,5,120,1,python,1600001000
+103,Implement quicksort algorithm,Write quicksort in python,1,Alice,8,200,2,python,1600002000
+104,Debug memory leak in asyncio,Troubleshoot coroutine leak,3,Charlie,4,80,1,python;asyncio,1600003000
+105,Question without answers,Unanswered question test,4,David,1,10,0,python,1600004000

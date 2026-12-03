@@ -1,0 +1,7 @@
+answer_id,question_id,owner_user_id,owner_display_name,score,is_accepted,creation_date
+201,101,2,Bob,4,True,1600000500
+202,101,3,Charlie,2,False,1600000600
+203,102,3,Charlie,5,True,1600001500
+204,103,2,Bob,6,True,1600002500
+205,103,2,Bob,1,False,1600002600
+206,104,1,Alice,3,True,1600003500
