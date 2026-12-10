@@ -40,9 +40,7 @@ def plot_overall_network(graph, output_path="visualizations/overall_network.png"
     legend_elements = [
         plt.Line2D([0], [0], marker="o", color="w", label=r"Node Size $\propto$ Total Activity (Questions + Answers)",
                    markerfacecolor="#2b5c8f", markersize=12, markeredgecolor="#142d47"),
-        plt.Line2D([0], [0], color="#5c6b73", lw=3.0, label=r"Edge Width $\propto$ Total Answers Exchanged (Answerer $\rightarrow$ Asker)"),
-        plt.Line2D([0], [0], marker="s", color="w", label="*Note: Isolated nodes are top-active users whose partners sit outside this 20-node sample",
-                   markerfacecolor="none", markersize=0)
+        plt.Line2D([0], [0], color="#5c6b73", lw=3.0, label=r"Edge Width $\propto$ Total Answers Exchanged (Answerer $\rightarrow$ Asker)")
     ]
     ax.legend(handles=legend_elements, loc="upper left", frameon=True, fontsize=8.5, framealpha=0.92)
 
