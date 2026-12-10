@@ -1,0 +1,75 @@
+test_01_blooms_classification_keywords (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_01_blooms_classification_keywords)
+Test Bloom's classification on specific ACM computing keywords across all levels. ... ok
+test_02_edge_direction_answerer_to_asker (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_02_edge_direction_answerer_to_asker)
+Verify edge direction is strictly Answerer -> Asker. ... ok
+test_03_edge_weight_accumulation (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_03_edge_weight_accumulation)
+Verify multiple answers between same user pair accumulate into edge weight. ... ok
+test_04_known_centrality_values (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_04_known_centrality_values)
+Verify in-degree and out-degree centralities match exact graph topology calculations. ... ok
+test_05_empty_dataset_handling (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_05_empty_dataset_handling)
+Verify pipeline handles completely empty DataFrames without crashing. ... ok
+test_06_missing_user_ids (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_06_missing_user_ids)
+Verify interactions drop rows where user IDs are missing or NaN. ... ok
+test_07_duplicate_records_handling (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_07_duplicate_records_handling)
+Verify duplicate answer records are de-duplicated. ... ok
+test_08_questions_without_answers (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_08_questions_without_answers)
+Verify questions with zero answers (e.g. Q105) do not produce orphaned interactions. ... ok
+test_09_activity_filtering (tests.test_pipeline.TestStackOverflowNetworkPipeline.test_09_activity_filtering)
+Verify filter_network_by_activity ranks nodes by questions + answers correctly. ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.098s
+
+OK
+============================================================
+ STACKOVERFLOW KNOWLEDGE NETWORK PIPELINE
+============================================================
+
+[1/5] Extracting Data for Tag: 'python'...
+[Offline Mode] Loading existing raw dataset from data/raw...
+Loaded: 30 questions, 101 answers, 115 users.
+
+[2/5] Categorizing Questions with Bloom's Taxonomy...
+Bloom's Taxonomy Distribution (all 6 levels):
+  - Remembering   :  1 (  3.3%)
+  - Understanding :  1 (  3.3%)
+  - Applying      : 24 ( 80.0%)
+  - Analyzing     :  1 (  3.3%)
+  - Evaluating    :  1 (  3.3%)
+  - Creating      :  2 (  6.7%)
+
+[3/5] Building Directed User Interaction Network...
+Full Interaction Graph: 108 nodes, 91 unique directed pairs, 92 total answers exchanged.
+Filtered Subgraph (Activity-Based): 20 nodes, 5 unique directed pairs, 5 answers exchanged, 12 isolated nodes.
+
+[4/5] Calculating Centralities and HITS...
+Exported network metrics to data/processed/network_metrics.csv
+=== Network Analysis Interpretation ===
+[Note: Edges are directed Answerer -> Asker. Metrics reflect network connectivity,
+ activity volume, and structural routing, NOT answer correctness or quality.]
+
+1. In-Degree Centrality (Knowledge Recipient / Asker):
+   - Highest: SalientGreen (0.1579)
+   - Interpretation: Received incoming answer edges from the greatest fraction of network peers;
+     represents a prominent consumer of community knowledge.
+
+2. Out-Degree Centrality (Knowledge Provider / Answerer):
+   - Highest: ShadowRanger (0.0526)
+   - Interpretation: Dispatched outgoing answer edges to the widest variety of distinct askers;
+     acts as an active knowledge broadcaster across the topic.
+
+3. Hub Values (HITS - Unweighted Structural Adjacency):
+   - Top Hub: Christian Jensen (0.3333)
+   - Interpretation: High hub scores identify prolific answerers who connect to
+     multiple prominent questioners throughout the network.
+
+4. Authority Values (HITS - Unweighted Structural Adjacency):
+   - Top Authority: SalientGreen (1.0000)
+   - Interpretation: High authority nodes represent key questioners who attract answers
+     from recognized community hubs (structural information sinks).
+
+[5/5] Generating Visualizations...
+Saved network visualization to visualizations/overall_network.png
+Saved Bloom's level visualizations to visualizations/blooms_taxonomy_networks.png
+
+Pipeline complete! Outputs saved in data/ and visualizations/

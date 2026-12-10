@@ -1,31 +1,778 @@
-question_id,title,body,owner_user_id,owner_name,score,answer_count,creation_date
-231767,What does the &quot;yield&quot; keyword do in Python?,,18300,Alex. S.,13138,51,1224800471
-419163,What does if __name__ == &quot;__main__&quot;: do?,,51518,Devoted,8450,40,1231301460
-394809,Does Python have a ternary conditional operator?,,51518,Devoted,8130,32,1230366738
-100003,What are metaclasses in Python?,,9951,Bite code,7536,28,1221804646
-82831,How do I check whether a file exists without exceptions?,,15616,spence91,7352,41,1221656100
-38987,How do I merge two dictionaries in a single expression in Python?,,3207,Carl Meyer,7129,45,1220341470
-89228,How do I execute a program or call a system command?,,17085,freshWoWer,6299,66,1221701730
-273192,"How do I create a directory, and any missing parent directories?",,13055,Parand,5830,28,1226084205
-522563,How can I access the index value in a &#39;for&#39; loop?,,51816,Joan Venge,5685,28,1233960474
-952914,How do I make a flat list out of a list of lists?,,110527,Emma,5521,32,1244147405
-136097,What is the difference between @staticmethod and @classmethod in Python?,,4766,Daryl Spitzer,4799,36,1222376517
-509211,How slicing in Python works,,24039,Simon,4714,38,1233700262
-176918,How can I find the index for a given item in a list?,,25680,Eugene M,4492,47,1223343578
-3294889,"Iterating over a dictionary using a &#39;for&#39; loop, getting keys",,1212392,TopChef,4430,17,1279664862
-16476924,How can I iterate over rows in a Pandas DataFrame?,,245549,Roman,4253,35,1368169489
-423379,How can I use a global variable in a function?,,46646,user46646,4050,27,1231393502
-415511,How do I get the current time in Python?,,46646,user46646,4002,54,1231217663
-123198,How do I copy a file?,,17693,Matt,3967,21,1222197828
-6470428,How can I catch multiple exceptions in one line? (in the &quot;except&quot; block),,198633,inspectorG4dget,3967,6,1308930908
-448271,What is __init__.py for?,,42974,Mat,3949,14,1232050149
-606191,Convert bytes to a string in Python 3,,2239,Tomas Sedovic,3888,23,1236082981
-1436703,What is the difference between __str__ and __repr__?,,165495,Casebash,3845,30,1253161665
-17071871,How do I select rows from a DataFrame based on column values?,,458429,szli,3635,20,1371058925
-1024847,How can I add new keys to a dictionary?,,90777,lfaraone,3602,20,1245622059
-3437059,Does Python have a string &#39;contains&#39; substring method?,,39677,Blankman,3585,10,1281322370
-6996603,How can I delete a file or folder in Python?,,854002,Zygimantas,3556,18,1312895142
-1132941,&quot;Least Astonishment&quot; and the Mutable Default Argument,,78374,Stefano Borini,3513,34,1247680837
-36901,What does ** (double star/asterisk) and * (star/asterisk) do for parameters?,,2572,Todd,3505,28,1220195075
-4906977,How can I access environment variables in Python?,,601738,Amit Yadav,3479,17,1296911015
-3207219,How do I list all files of a directory?,,385652,duhhunjonn,3463,21,1278617482
+question_id,title,body,owner_user_id,owner_name,score,view_count,answer_count,tags,creation_date
+70888007,Error occurred while reading WSGI handler: Error,"<p>when I want to open the django project, I encounter such an error. My django projects are live on the same server, but I encountered such an error on the last site I opened.</p>
+<p>web.config:</p>
+<pre><code>&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;configuration&gt;
+ &lt;system.webServer&gt;
+  &lt;handlers&gt;
+   &lt;add name=&quot;Python FastCGI&quot; path=&quot;*&quot; verb=&quot;*&quot; modules=&quot;FastCgiModule&quot; scriptProcessor=&quot;c:\python39\python.exe|c:\python39\lib\site-packages\wfastcgi.py&quot; resourceType=&quot;Unspecified&quot; requireAccess=&quot;Script&quot; /&gt;
+ &lt;/handlers&gt;    
+ &lt;tracing&gt;
+  &lt;traceFailedRequests&gt;
+    &lt;clear /&gt;
+  &lt;/traceFailedRequests&gt;
+ &lt;/tracing&gt;
+&lt;/system.webServer&gt;
+&lt;appSettings&gt;
+&lt;add key=&quot;WSGI_HANDLER&quot; value=&quot;umy.wsgi.application&quot; /&gt;
+&lt;add key=&quot;DJANGO_SETTINGS_MODULE&quot; value=&quot;umy.settings&quot; /&gt;
+&lt;add key=&quot;PYTHONPATH&quot; value=&quot;C:\Inetpub\vhosts\domain.com\httpdocs&quot; /&gt;
+&lt;/appSettings&gt;
+&lt;system.web&gt;
+&lt;compilation tempDirectory=&quot;C:\Inetpub\vhosts\domain.com\tmp&quot; /&gt;
+&lt;/system.web&gt;
+&lt;/configuration&gt;
+</code></pre>
+<p>The error I get is about;</p>
+<pre><code>Error occurred while reading WSGI handler:
+
+Traceback (most recent call last):
+File &quot;c:\python39\lib\site-packages\wfastcgi.py&quot;, line 791, in main
+env, handler = read_wsgi_handler(response.physical_path)
+File &quot;c:\python39\lib\site-packages\wfastcgi.py&quot;, line 633, in read_wsgi_handler
+handler = get_wsgi_handler(os.getenv(&quot;WSGI_HANDLER&quot;))
+File &quot;c:\python39\lib\site-packages\wfastcgi.py&quot;, line 616, in get_wsgi_handler
+raise ValueError('&quot;%s&quot; could not be imported%s' % (handler_name, last_tb))
+ValueError: &quot;umy.wsgi.application&quot; could not be imported: Traceback (most recent call last):
+File &quot;c:\python39\lib\site-packages\wfastcgi.py&quot;, line 600, in get_wsgi_handler
+handler = __import__(module_name, fromlist=[name_list[0][0]])
+File &quot;.\umy\wsgi.py&quot;, line 9, in &lt;module&gt;
+application = get_wsgi_application()
+File &quot;c:\python39\lib\site-packages\django\core\wsgi.py&quot;, line 13, in get_wsgi_application
+return WSGIHandler()
+File &quot;c:\python39\lib\site-packages\django\core\handlers\wsgi.py&quot;, line 127, in __init__
+self.load_middleware()
+File &quot;c:\python39\lib\site-packages\django\core\handlers\base.py&quot;, line 40, in load_middleware
+middleware = import_string(middleware_path)
+File &quot;c:\python39\lib\site-packages\django\utils\module_loading.py&quot;, line 17, in import_string
+module = import_module(module_path)
+File &quot;c:\python39\lib\importlib\__init__.py&quot;, line 127, in import_module
+return _bootstrap._gcd_import(name[level:], package, level)
+ModuleNotFoundError: No module named 'htmlmin'
+
+
+
+StdOut: 
+
+StdErr: 
+</code></pre>
+<p>I'm sorry for my bad english</p>
+",11208371.0,yumlusoft,1,9030,1,python;django;iis;webdeploy,1643335282
+79992054,How to convert constraints.txt to uv constraint-dependencies section,"<p>I have a <code>uv</code> project with a long list of constraints, meaning packages that aren't required, but if something does require it I need to use a specific version or range. <code>uv</code> allows constraints in a <code>pyproject.toml</code> like:</p>
+<pre class=""lang-toml prettyprint-override""><code>[tool.uv]
+constraint-dependencies = [
+    &quot;Jinja2==3.1.6&quot;,
+    &quot;requests==2.33.1&quot;
+]
+</code></pre>
+<p>The problem is I have a <a href=""https://dist.plone.org/release/6.2.1/constraints.txt"" rel=""nofollow noreferrer"">huge constraints file</a>. Basically I am looking for a <code>uv</code> command that will take a constraints file and add/update the tool.uv.constraint-dependencies section for each constraint.</p>
+<p>I could write a script to do this, but I feel like either (1) this should already be supported or (2) it's not supported because there is something wrong with what I want to do.</p>
+",13752841.0,Eric Wohnlich,2,193,2,python;uv,1786394685
+71489312,Adjust image white balance by setting new gray point using OpenCV in python,"<p>In Photoshop there is an option to adjust the white balance of an image by choosing a new gray point. When that is done each image pixel color is recalculated based on that single gray pixel color. I am trying to automate this process in python. You can check this short <a href=""https://youtu.be/MUh3vZT0tbo?t=55"" rel=""nofollow noreferrer"">video explaining the process in photoshop.</a></p>
+<p><a href=""https://i.sstatic.net/yCKgg.png"" rel=""nofollow noreferrer""><img src=""https://i.sstatic.net/yCKgg.png"" alt=""Photoshop UI for adjusting gray point of an image"" /></a></p>
+<p><strong>Question 1. What is the function that is used to transform pixels when you have a new gray point color (RGB) values.</strong></p>
+<p>Note 1. I could not find any information on how this is actually calculated.
+Note 2. I already found the pixel that I want to use as a new gray point.</p>
+<p><strong>Question 2. What is the python code to apply this function to an image using OpenCV.</strong></p>
+",277021.0,Cyprian,1,2103,1,python;opencv;image-processing;photoshop,1647380246
+65174778,Issues when using emoji module to print emojis - UnicodeEncodeError: &#39;charmap&#39; codec can&#39;t encode character,"<p>I am using emoji module to print emojis, but it is not working. I am using this code:</p>
+<pre><code>print(emoji.emojize('python is:thumbs_up:'))
+</code></pre>
+<p>and it shows the following error:</p>
+<blockquote>
+<pre><code>UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f44d' in position 9: character maps to &lt;undefined&gt;
+</code></pre>
+</blockquote>
+",14308452.0,MILANDEEP SINGH,0,2463,3,python;module;emoji,1607302694
+80022396,Importing MTEX object from `.mat` file with SciPy does not load data,"<p>I am currently working on translating MATLAB code using MTEX into Python (mainly for personal reasons), and I am importing <code>segmentedData.mat</code> to use in the translated code. In the <code>mat</code> file, <code>grains</code> is an MTEX <code>grain2d</code> object, and it can be manipulated as such in the MATLAB code to be translated. However, when I use <code>scipy.io.loadmat</code>, <code>grains</code> is converted to some sort of metadata object, and I can't find any of the actual data.</p>
+<p>Python MWE:</p>
+<pre class=""lang-py prettyprint-override""><code>import numpy as np
+import scipy.io
+from mtex import *
+
+mat = scipy.io.loadmat(&quot;segmentedData.mat&quot;)
+
+print(mat[&quot;grains&quot;])
+</code></pre>
+<p>This outputs the following:</p>
+<pre class=""lang-none prettyprint-override""><code>[('MCOS', 'grain2d', array([[3707764736],
+        [         2],
+        [         1],
+        [         1],
+        [        51],
+        [        12]], dtype=uint32))    ]
+</code></pre>
+<p>It seems like the code recognizes a <code>grain2d</code>, but I don't know how to actually extract the data. <code>mat[&quot;grains&quot;].dtype</code> is <code>[('_TypeSystem', 'O'), ('_Class', 'O'), ('_ObjectMetadata', 'O')]</code>, so this seems to be all the data I get. I even checked the array to see if the 3-billion-ish number was actually a length, but it's a plain old number.</p>
+<p>I <em>can</em> translate the original MATLAB code that originally generated <code>segmentedData.mat</code>, but this would be a major hassle and I would prefer not to. Is there some other solution I'm missing?</p>
+",13201331.0,Someone,0,23,0,python;matlab,1796930183
+32862169,"selenium webdriver url navigation (on microsoft edge with window10) , hang after 28/29th url","<p>I have been doing URL navigation (list of URLs in a file) using selenium webdriver for Microsoft Edge browser on a Windows 10 machine.
+I have written an automation script in python.</p>
+<p>code snippet:</p>
+<pre><code>driver = webdriver.Edge()
+driver.set_page_load_timeout(60)
+for url in list_of_url: #100 url
+print &quot;navigating url :&quot;,url
+driver.get(url)
+</code></pre>
+<p>After navigating the 28th url, the script hanged on the 29th URL on &quot;driver.get(url)&quot; line, and never returned.
+I have also tried with a different list of urls, the behavior is the same, it hanged on the 29th url.</p>
+<p>Please look into this issue.</p>
+",4924577.0,Rishikesh gupta,1,9399,1,python;selenium-webdriver;microsoft-edge,1443604151
+35640726,How to set connection timeout in SQLAlchemy,"<p>I'm trying to figure out how to set the connection timeout in <code>create_engine()</code>, so far I've tried:</p>
+
+<pre><code>create_engine(url, timeout=10)
+</code></pre>
+
+<blockquote>
+  <p>TypeError: Invalid argument(s) 'timeout' sent to create_engine(), using configuration PGDialect_psycopg2/QueuePool/Engine.  Please check
+  that the keyword arguments are appropriate for this combination of
+  components.</p>
+</blockquote>
+
+<pre><code>create_engine(url, connection_timeout=10)
+</code></pre>
+
+<blockquote>
+  <p>TypeError: Invalid argument(s) 'connection_timeout' sent to
+  create_engine(), using configuration
+  PGDialect_psycopg2/QueuePool/Engine.  Please check that the keyword
+  arguments are appropriate for this combination of components.</p>
+</blockquote>
+
+<pre><code>create_engine(db_url, connect_args={'timeout': 10})
+</code></pre>
+
+<blockquote>
+  <p>(psycopg2.OperationalError) invalid connection option
+  ""timeout""</p>
+</blockquote>
+
+<pre><code>create_engine(db_url, connect_args={'connection_timeout': 10})
+</code></pre>
+
+<blockquote>
+  <p>(psycopg2.OperationalError) invalid connection option
+  ""connection_timeout""</p>
+</blockquote>
+
+<pre><code>create_engine(url, pool_timeout=10)
+</code></pre>
+
+<p>What should I do?</p>
+",267719.0,daveoncode,62,116465,10,python;postgresql;sqlalchemy;psycopg2,1456444190
+55131894,MaybeEncodingError: Error sending result: &#39;&lt;multiprocessing.pool.ExceptionWithTraceback object at 0x0000018F09F334A8&gt;&#39;,"<p>I am getting the below error when I am downloading files using multiprocessing. I am downloading Wikipedia page views and they have it by hour so it might include a lot of downloading.</p>
+<p>What could cause this error and how could I solve it?</p>
+<blockquote>
+<p>MaybeEncodingError: Error sending result:
+'&lt;multiprocessing.pool.ExceptionWithTraceback object at
+0x0000018F09F334A8&gt;'. Reason: 'TypeError(&quot;cannot serialize
+'_io.BufferedReader' object&quot;,)'</p>
+</blockquote>
+<pre><code>import fnmatch
+import requests
+import urllib.request
+from bs4 import BeautifulSoup
+import multiprocessing as mp
+
+def download_it(download_file):
+    global path_to_save_document
+    filename = download_file[download_file.rfind(&quot;/&quot;)+1:]
+    save_file_w_submission_path = path_to_save_document + filename
+    request = urllib.request.Request(download_file)
+    response = urllib.request.urlopen(request)
+    data_content = response.read()
+    with open(save_file_w_submission_path, 'wb') as wf:    
+        wf.write(data_content)
+    print(save_file_w_submission_path)  
+    
+pattern = r'*200801*'
+url_to_download = r'https://dumps.wikimedia.org/other/pagecounts-raw/'
+path_to_save_document = r'D:\Users\Jonathan\Desktop\Wikipedia\\'    
+
+def main():
+    global pattern
+    global url_to_download
+    r  = requests.get(url_to_download)
+    data = r.text
+    soup = BeautifulSoup(data,features=&quot;lxml&quot;)
+    
+    list_of_href_year = []
+    for i in range(2):
+        if i == 0:
+            for link in soup.find_all('a'):
+                lien = link.get('href')
+                if len(lien) == 4:
+                    list_of_href_year.append(url_to_download + lien + '/')
+        elif i == 1:
+            list_of_href_months = [] 
+            list_of_href_pageviews = []        
+            for loh in list_of_href_year: 
+                r  = requests.get(loh)
+                data = r.text
+                soup = BeautifulSoup(data,features=&quot;lxml&quot;)   
+                for link in soup.find_all('a'):
+                    lien = link.get('href')
+                    if len(lien) == 7:
+                        list_of_href_months.append(loh + lien + '/')
+                if not list_of_href_months:
+                   continue
+                for lohp in list_of_href_months: 
+                    r  = requests.get(lohp)
+                    data = r.text
+                    soup = BeautifulSoup(data,features=&quot;lxml&quot;)              
+                    for link in soup.find_all('a'):
+                        lien = link.get('href')
+                        if &quot;pagecounts&quot; in lien:
+                            list_of_href_pageviews.append(lohp + lien)       
+    
+    matching_list_of_href = fnmatch.filter(list_of_href_pageviews, pattern)   
+    matching_list_of_href.sort()
+    with mp.Pool(mp.cpu_count()) as p:
+        print(p.map(download_it, matching_list_of_href))
+    
+if __name__ == '__main__':
+    main()
+</code></pre>
+",2865368.0,Jonathan Lam,15,20074,2,python;multiprocessing,1552431498
+80020788,The Kernel crashed while executing code in the current cell from keras.applications.vgg16 import VGG16 (python 3.14.6),"<p>I have trained a CNN model, I want to visualize CNN internal layers.</p>
+<p>I am using python 3.14.6. When I import model vgg16:</p>
+<pre class=""lang-py prettyprint-override""><code>from keras.applications.vgg16 import VGG16
+</code></pre>
+<p>I get window popup error:</p>
+<blockquote>
+<p>Cannot run cells, as the kernel 'base (Python 3.14.6)' is dead.</p>
+</blockquote>
+<p>When I restart kernel, I get error:</p>
+<blockquote>
+<p>The Kernel crashed while executing code in the current cell or a previous cell.  Please review the code in the cell(s) to identify a possible cause of the failure.  Click here for more info.  View Jupyter log for further details.</p>
+</blockquote>
+",17649464.0,Silikazi,1,233,0,python;keras;neural-network;conv-neural-network;vgg-net,1796667818
+20618804,How to smooth a curve for a dataset,"<p>Lets assume we have a dataset which might be given approximately by:</p>
+<pre><code>import numpy as np
+x = np.linspace(0,2*np.pi,100)
+y = np.sin(x) + np.random.random(100) * 0.2
+</code></pre>
+<p>Therefore we have a variation of 20% of the dataset. My first idea was to use the <code>UnivariateSpline</code> function of scipy, but the problem is that this does not consider the small noise well. If you consider the frequencies, the background is much smaller than the signal, so a spline only of the cutoff might be an idea, but that would involve a back and forth Fourier transformation, which might result in bad behavior.
+Another way would be a moving average, but this would also need the right choice of delay.</p>
+<p>Any hints/books or links on how to tackle this problem?</p>
+<p><img src=""https://i.sstatic.net/bcaCP.png"" alt=""example"" /></p>
+",1117766.0,varantir,307,621427,13,python;numpy;scipy;signal-processing;smoothing,1387220791
+80017292,"Getting Combination Permutations of Several Lists, With Segments of Length N","<p>The problem I am trying to solve is a modified version of the <em>Traveling Salesman Problem</em> for Hamiltonian paths using a <em>genetic algorithm</em>.</p>
+<p>It's likened to like two trucks doing deliveries from a depot:</p>
+<ul>
+<li>Truck 1 starts at depot, visits half the cities, and returns to the depot.</li>
+<li>Truck 2 then starts at the depot, leaves the depot, visits the other half of the cities, and returns to the depot.</li>
+</ul>
+<p>So my final path should have the starting point at the beginning, middle, and end of the path, and each city should only be visited once across the two equally-sized subpaths for trucks 1 and 2.</p>
+<hr />
+<p>The part I want tips for is the <em>crossover step of the genetic algorithm</em>. Taking the fittest of the parent population, I want to take their paths and split them into segments of length n, then find all possible permutations of those segments. I can trim invalid paths and select the fittest paths later, so don't worry about making them valid- I <em>just want all permutations of those segments right now</em>.</p>
+<p>My parameters are n, which is the segment length, and parent_population, which is a list of tuples where each tuple is a valid path of format (depot, subpath_1, depot, subpath_2, depot). My output should be a list of tuples of the resulting permutations. It should account for paths that have an uneven amount of cities, meaning that subpath_1 and subpath_2 are of different lengths. It should also account for if the subpaths cannot be cleanly divided by n.</p>
+<p>Example with a segment length of 2 with expected output and  formatting: <em>depot in the start, middle, and end</em>:</p>
+<pre class=""lang-py prettyprint-override""><code>parent_pop = [
+    (Depot, A, B, Depot, C, D, Depot),
+    (Depot, D, C, Depot, B, A, Depot)
+]
+
+segment_len = 2  
+# returns:
+[
+    (Depot, A, B, Depot, A, B, Depot), 
+    (Depot, A, B, Depot, B, A, Depot), 
+    (Depot, A, B, Depot, C, D, Depot), 
+    (Depot, A, B, Depot, D, C, Depot), 
+    (Depot, B, A, Depot, A, B, Depot),
+    (Depot, B, A, Depot, B, A, Depot), 
+    (Depot, B, A, Depot, C, D, Depot), 
+    (Depot, B, A, Depot, D, C, Depot), 
+    (Depot, C, D, Depot, A, B, Depot), 
+    ...
+]
+</code></pre>
+",31513775.0,VivianHeart,-2,527,1,python;list;permutation;pseudocode,1794954442
+80022331,Why does my Python OpenCV process hit a 4 GiB memory limit when reading 26 RTSP streams?,"<p>I’m running a Python crowd-counting pipeline that reads 26 H.264 cameras over RTSP through a WireGuard tunnel. With 8 cameras, the pipeline processes about one frame per second per camera and remains stable. With 26 cameras, the ingest container reaches its 4 GiB memory limit and Kubernetes reports OOMKilled within about 3 minutes.</p>
+<p>How frames are processed</p>
+<p>A single Python 3.12 process starts one thread per camera. Each thread opens its stream with cv2.VideoCapture(url, cv2.CAP_FFMPEG).</p>
+<p>Each camera reader reads about 5 FPS. I keep 1 FPS per camera for inference and drop the remaining frames.</p>
+<p>I resize the selected frames to 1280 × 1280, convert them to FP32, and send them to Triton 24.08 on a single NVIDIA T4. YOLOv8m uses batches of up to 4, and the PET crowd-counting model uses a batch size of 1.</p>
+<p>The ingest container is limited to 4 CPU cores and 4 GiB of RAM. The host has 8 vCPUs and 32 GB of RAM.</p>
+<p>What I observe</p>
+<p>Active camerasObserved behavior8Stable at about 1 FPS processed per camera, with no observed drops26CPU usage reaches the 4-core limit. Between 8 and 16 readers repeatedly report no frame for 15 s and reconnect. The container is OOM-killed within about 3 minutes.</p>
+<p>One 1280 × 1280 three-channel FP32 tensor occupies 18.75 MiB. Even with one such tensor per camera, that accounts for about 488 MiB. I haven’t measured how much memory the decoders, queued frames, preprocessing copies, and outstanding inference requests each retain.</p>
+<p>For this OpenCV-to-Triton pipeline, how can I determine which stage is retaining memory so I can bound the number of frames and tensors held at once? For my use case, it’s fine to discard an older frame when a newer one arrives.</p>
+",33367043.0,CHARAN,-2,133,0,python;opencv;computer-vision;rtsp,1796907356
+80021160,Why does `lazy from` act eagerly for many stdlib imports?,"<p>The following Python 3.15 code should <a href=""https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-lazy-imports"" rel=""nofollow noreferrer"">lazily import</a> <code>ABC</code> in the REPL, right?</p>
+<pre class=""lang-py prettyprint-override""><code>&gt;&gt;&gt; lazy from abc import ABC
+</code></pre>
+<p>But it <em><strong>doesn't</strong></em>.</p>
+<p>If I check what <code>ABC</code> really points to:</p>
+<pre class=""lang-py prettyprint-override""><code>&gt;&gt;&gt; globals()['ABC']
+&lt;class 'abc.ABC'&gt;
+</code></pre>
+<p>I see that <code>ABC</code> has been <strong><em>eagerly</em> imported</strong> instead of <strong><em>lazily</em> imported</strong>.</p>
+<p>(I would expect to see <code>&lt;lazy_import 'abc.ABC'&gt;</code> if it were truly lazy, instead of <code>&lt;class 'abc.ABC'&gt;</code>.)</p>
+<p>In fact, it's not just <code>abc</code>. <strong><em>None</em> of the following</strong> are lazily imported:</p>
+<pre class=""lang-py prettyprint-override""><code>&gt;&gt;&gt; lazy from atexit import register
+&gt;&gt;&gt; lazy from contextlib import suppress
+&gt;&gt;&gt; lazy from dataclasses import dataclass
+&gt;&gt;&gt; lazy from dis import dis
+&gt;&gt;&gt; lazy from functools import partial
+&gt;&gt;&gt; lazy from operator import neg
+&gt;&gt;&gt; lazy from time import sleep
+</code></pre>
+<p>Proof:</p>
+<pre class=""lang-py prettyprint-override""><code>&gt;&gt;&gt; for name in ('register', 'suppress', 'dataclass', 'dis', 'partial', 'neg', 'sleep'):
+...     print(globals()[name])
+...
+&lt;built-in function register&gt;
+&lt;class 'contextlib.suppress'&gt;
+&lt;function dataclass at 0x000001CF26BC6090&gt;
+&lt;function dis at 0x000001CF26B1F480&gt;
+&lt;class 'functools.partial'&gt;
+&lt;built-in function neg&gt;
+&lt;built-in function sleep&gt;
+</code></pre>
+<p><strong>Why does <code>lazy from ... import</code> appear to act identically to <code>from ... import</code>?</strong></p>
+",32863643.0,JadenV15,3,159,1,python;python-import;lazy-loading;python-3.15,1796837541
+80022327,"File writelines() strips some quotes, I need to include these","<p>I am working on a project where I need to write to a CSV file.<br />
+I am trying to write the following object (this object is stored in <code>QuestionManager._questions</code>):</p>
+<pre class=""lang-py prettyprint-override""><code>Question(&quot;How do you create a multiline string in Python?&quot;,
+        {&quot;a&quot;: '&quot;This is a multiline string&quot;', &quot;b&quot;: &quot;'This is a multiline string'&quot;,
+&quot;c&quot;: '&quot;&quot;&quot;This is a multiline string&quot;&quot;&quot;', &quot;d&quot;: &quot;(a and b)&quot;},
+        {&quot;c&quot;},
+        1,
+        &quot;python&quot;,
+        True)
+</code></pre>
+<p>By using this functionality:</p>
+<pre><code># Open file in overwrite mode
+with open(file_name, mode=&quot;w&quot;) as csvfile:
+    # Write headers
+csvfile.write(&quot;text,option_a,option_b,option_c,option_d,answers,marks_per_answer,topic,last_attempt\n&quot;)
+            # In answers col, if len(answers) &gt; 1 then split with semi-colons (;)
+            csvfile.writelines(
+                [f&quot;{q.get_text()},{q.get_options()[&quot;a&quot;]},{q.get_options()[&quot;b&quot;]},{q.get_options()[&quot;c&quot;]},{q.get_options()[&quot;d&quot;]},{';'.join(q.get_answers())},{q.get_marks_per_answer()},{q.get_topic()},{q.get_last_attempt()}\n&quot; for q in self._questions])
+</code></pre>
+<pre><code>    def get_options(self):
+        &quot;&quot;&quot;Getter for options
+
+        Returns:
+            dict: Question Options
+        &quot;&quot;&quot;
+        return self._options
+</code></pre>
+<p>When writing to a file this way, the answers for &quot;c&quot; for example should be this in the file:</p>
+<pre class=""lang-none prettyprint-override""><code>&quot;&quot;&quot;This is a multiline string&quot;&quot;&quot;
+</code></pre>
+<p>But instead this is what is outputted:</p>
+<pre class=""lang-none prettyprint-override""><code>This is a multiline string
+</code></pre>
+<p>How can I stop Python from stripping my quotes from my answers when writing to a CSV? Reading works perfectly well.</p>
+<p><a href=""https://i.sstatic.net/XIS3hsec.png"" rel=""nofollow noreferrer""><img src=""https://i.sstatic.net/XIS3hsec.png"" alt=""CSV file output does not contain quotes like it should"" /></a></p>
+",19633402.0,Chelsea-Fox,-6,209,2,python;csv,1796905417
+28991015,Remove __pycache__ folders and .pyc files from Python project,"<p>What is the best way to clear out all the <code>__pycache__</code>  folders and <code>.pyc</code>/<code>.pyo</code> files from a Python project?</p>
+<p>I have seen multiple users suggest the <code>pyclean</code> script bundled with Debian, but this does not remove the folders. I want a simple way to clean up the project before pushing the files to my DVS.</p>
+",2411063.0,SalientGreen,363,447964,22,python;version-control;delete-file;temporary-files,1426088345
+18618288,How do I convert dates into ISO-8601 DateTime format in a Pandas dataframe?,"<p>I have the dataframe below (using python/pandas).</p>
+<pre class=""lang-none prettyprint-override""><code>q_string   q_visits  q_date
+red        1790      02/10/2012 00:00
+blue       364       02/10/2012 00:00
+current    280       02/10/2012 00:00
+molecular  259       02/10/2012 00:00
+cell       201       02/10/2012 00:00
+</code></pre>
+<p>How can I convert the <code>q_date</code> field into ISO-8601 DateTime format (yyyy-MM-ddTHH:mm:ssZ)?</p>
+",213216.0,user7289,21,52231,5,python;pandas;date;datetime;iso8601,1378309500
+38067704,How to change the datetime format in Pandas,"<p>My dataframe has a <code>DOB</code> column (example format <strong><code>1/26/2016</code></strong>) which by default gets converted to Pandas dtype 'object'.</p>
+<p>Converting this to date format with <code>df['DOB'] = pd.to_datetime(df['DOB'])</code>, the date gets converted to: <strong><code>2016-01-26</code></strong> and its dtype is <code>datetime64[ns]</code>.</p>
+<p>Now I want to convert this date format to <strong><code>01/26/2016</code> or any other general date format</strong>. How do I do it?</p>
+<p>(Whatever the method I try, it always shows the date in <code>2016-01-26</code> format.)</p>
+",5066010.0,yome,257,1020581,9,python;pandas;datetime,1467091610
+80020978,Why `lazy from ... import` returns non-lazy names when done after an eager import?,"<p>Suppose we do <code>lazy import</code> after a module has already been eagerly <code>import</code>ed:</p>
+<pre class=""lang-py prettyprint-override""><code>import json
+
+lazy import json
+
+print(globals()['json']) # &lt;lazy_import 'json'&gt;
+</code></pre>
+<p>The import stays lazy. Now do the same but with <code>lazy from</code>:</p>
+<pre class=""lang-py prettyprint-override""><code>import json
+
+lazy from json import dumps
+
+print(globals()['dumps']) # &lt;function dumps at 0x000002557019FE20&gt;
+</code></pre>
+<p>Strangely, we get the actual function instead of <code>&lt;lazy_import 'json.dumps'&gt;</code>.</p>
+<p>Why is this?</p>
+",32863643.0,JadenV15,0,194,1,python;python-import;lazy-loading;python-3.15,1796750771
+80021120,How to get the fully qualified target name of a lazy import proxy,"<p>In Python 3.15, <a href=""https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-lazy-imports"" rel=""nofollow noreferrer"">lazily imported</a> modules and module attributes are represented by proxies of type <a href=""https://docs.python.org/3/library/types.html#types.LazyImportType"" rel=""nofollow noreferrer""><code>types.LazyImportType</code></a>.</p>
+<p>Since proxies are placeholders for the actual objects, I wanted to know if there was a way to get the target name of a proxy. I tried <code>__name__</code>, but that doesn't exist:</p>
+<pre class=""lang-py prettyprint-override""><code>&gt;&gt;&gt; lazy from json import loads
+&gt;&gt;&gt; globals()['loads'].__name__
+Traceback (most recent call last):
+  File &quot;&lt;python-input-1&gt;&quot;, line 1, in &lt;module&gt;
+    globals()['loads'].__name__
+AttributeError: cannot access attribute '__name__' on unresolved lazy import 'json.loads'. Did you mean '.__ne__' instead of '.__name__'?
+</code></pre>
+<p>The only documented attribute of proxies seems to be <a href=""https://docs.python.org/3/library/types.html#types.LazyImportType.resolve"" rel=""nofollow noreferrer""><code>LazyImportType.resolve()</code></a>.</p>
+<p>Is there a way to get the fully qualified module or module attribute name that a proxy resolves to, without having to resolve it?</p>
+<hr />
+<p>There is a way to get a <em>set</em> of fully qualified module or module attribute names that have been lazily imported: <a href=""https://docs.python.org/3/library/sys.html#sys.lazy_modules"" rel=""nofollow noreferrer""><code>sys.lazy_modules</code></a>. Demo:</p>
+<pre class=""lang-py prettyprint-override""><code>&gt;&gt;&gt; import sys
+&gt;&gt;&gt; lazy from json import loads
+&gt;&gt;&gt; sys.lazy_modules
+{'json.loads', 'heapq.nlargest', 'locale', 'glob._no_recurse_symlinks', 'copy.copy', 'shutil', 'glob._StringGlobber', 'copy', 'sysconfig', 'glob', 'json', 'heapq'}
+</code></pre>
+<p>However, I have not found a way to get the target name of an <em>individual</em> lazy proxy.</p>
+",32863643.0,JadenV15,1,134,1,python;python-import;lazy-loading;python-3.15,1796823673
+13773861,How can we make __future__ imports global?,"<p>Specs: Python 2.7</p>
+<p>I'm working on a project that has several modules, I want to activate some features from the <code>__future__</code> module in all of them. I would like to import all the features I need on one module, and then import that single module to every other, and have those features be active in all of them, or something to that effect.</p>
+<p>I tried:</p>
+<p><code>A.py</code></p>
+<pre><code>from __future__ import division
+</code></pre>
+<p><code>B.py</code></p>
+<pre><code>import A
+print(1/2)
+</code></pre>
+<p>Running <code>B.py</code> the division was still integer. I tried:</p>
+<p><code>A.py</code></p>
+<pre><code>print(1/2)
+</code></pre>
+<p><code>B.py</code></p>
+<pre><code>from __future__ import division
+import A
+</code></pre>
+<p>Running <code>B.py</code> gave the same result. With both previous examples I also tried switching <code>import A</code> to <code>from A import *</code> with the same results.</p>
+<p>I searched Google for a while, and found the best description about how the <code>__future__</code> module works, obviously enough, on the Python documentation. There I could only find the assurance the features would be active in the module they were imported to, without any mention of how to do it globally.</p>
+<p>So I'd like to know if there is a way of doing this, either the way I described, or creating some sort of runtime configuration file, or through some other means.</p>
+",311564.0,xor,20,4145,2,python;python-2.7,1354933750
+2884509,Django select max id,"<p>given a standard model (called Image) with an autoset 'id', how do I get the max id?</p>
+
+<p>So far I've tried:</p>
+
+<pre><code>max_id = Image.objects.all().aggregate(Max('id'))
+</code></pre>
+
+<p>but I get a 'id__max' Key error.</p>
+
+<p>Trying </p>
+
+<pre><code>max_id = Image.objects.order_by('id')[0].id
+</code></pre>
+
+<p>gives a 'argument 2 to map() must support iteration' exception</p>
+
+<p>Any help?</p>
+",42636.0,pistacchio,33,39270,7,python;django,1274465940
+80021167,"When creating a class that contains another class in Python, should I have the outer class construct the objects itself or pass them in constructed?","<p>Sorry if the wording of the title is a bit awkward.</p>
+<p>Say I have a <code>Line</code> class in Python that contains a list of <code>Point</code> objects. Would it make more sense for to pass in the already made points when constructing <code>Line</code> (Example 1), or would it be 'better' to make the <code>Point</code> objects when constructing <code>Line</code> (Example 2). I understand that different use cases may have different answers but I want to know the general best practice for classes that rely on containing other classes.</p>
+<hr />
+<p><strong>Example 1:</strong></p>
+<pre class=""lang-py prettyprint-override""><code>class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+class Line:
+    def __init__(self, points):
+        self.points = points
+
+l = Line( [Point(1, 2), Point(3, 4)] )
+</code></pre>
+<p><strong>Example 2:</strong></p>
+<pre class=""lang-py prettyprint-override""><code>class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+class Line:
+    def __init__(self, points):
+        self.points = [Point(*p) for p in points]
+
+l = Line( [(1, 2), (3, 4)] )
+</code></pre>
+",33367415.0,kawa,-4,169,2,python;class;containers,1796839549
+4838994,Float to binary,"<p>I'm trying to convert a floating point number to binary representation; how can I achieve this?
+My goal is, however, not to be limited by 2m so I'm hoping for something that could be easily extended to any base (3, 4, 8) ecc.</p>
+
+<p>I've got a straightforward implementation so far for integers:</p>
+
+<pre><code>import string
+
+LETTER = '0123456789' + string.ascii_lowercase
+def convert_int(num, base):
+    if base == 1:
+        print ""WARNING! ASKING FOR BASE = 1""
+        return '1' * num if num != 0 else '0'
+
+    if base &gt; 36: raise ValueError('base must be &gt;= 1 and &lt;= 36')
+
+    num, rest = divmod(num, base)
+    rest = [LETTER[rest]]
+    while num &gt;= base:
+        num, r = divmod(num, base)
+        rest.append(LETTER[r])
+    rest.reverse()
+    return (LETTER[num] if num else '') + ''.join(str(x) for x in rest)
+</code></pre>
+
+<p>any help appreciated :)</p>
+
+<p>edit:</p>
+
+<pre><code>def convert_float(num, base, digits=None):
+    num = float(num)
+    if digits is None: digits = 6
+
+    num = int(round(num * pow(base, digits)))
+    num = convert_int(num, base)
+    num = num[:-digits] + '.' + num[:digits]
+    if num.startswith('.'): num = '0' + num
+    return num
+</code></pre>
+
+<p>is that right? why do i get this behaviour?</p>
+
+<pre><code>&gt;&gt;&gt; convert_float(1289.2893, 16)
+'509.5094a0'
+&gt;&gt;&gt; float.hex(1289.2983)
+'0x1.42531758e2196p+10'
+</code></pre>
+
+<p>p.s.
+<a href=""https://stackoverflow.com/questions/3954498/how-to-convert-float-number-to-binary"">How to convert float number to Binary?</a></p>
+
+<p>I've read that discussion, but I don't get the answer.. I mean, does it work only for 0.25, 0.125? and I dont understand the phrase 'must be in reverse order'...</p>
+",465159.0,Ant,7,36752,7,python;binary;floating-point,1296329690
+80022293,"How can I improve the corpus of my AI model,mark?","<p>I am just a teenager which is trying to build his first AI model with his 5060 on his laptop, I have used claude code, to me hel me build the thing, but has been more difficult than what I initially thought, I have even tried to build my own architecture form scratch and even to infer the weights and structure of the neurons of my transformer, training a hypernetwork with data of qwen 2 0.5 b, 8 and 9b in order to see if I finally could achieve my goal of building mark B ( my model Mark with a billion parametres on my device), but I having some problems with the training data of my model, specially with the reasoning, because I dont want to build a useless model and tried to go for a model with 100-300 M parametres with the capability of one of several billion,yeah I know it sounds delussional but I just have that  type of stupid desires,  could you send to me corpuses in english or if you have them in spanish I would be pleased to train my mark modeel?, sorry if my english is not the best, I am still trying to improve it.</p>
+",22257076.0,&#193;lvaro Castro Garc&#237;a,-11,126,0,python;artificial-intelligence;training-data;claude-code,1796896080
+80022286,Which is better? PyTorch or TensorFlow?,"<p>I am currently learning PyTorch and artificial intelligence.</p>
+<p>In the world of AI and deep learning, two names come up quite often: PyTorch and TensorFlow.</p>
+<p>Is there anyone here who works with these and could tell me which one is better?</p>
+<p>Also, is there a difference in their areas of specialization—for instance, is one better suited for a particular domain while the other excels in a different one?</p>
+<p>And is the NVIDIA GeForce RTX 3050 a good choice for getting started, learning, and working on relatively small projects?</p>
+",32904734.0,Milad,-13,207,0,tooling-recommendation;python;tensorflow;pytorch;artificial-intelligence,1796892136
+80003122,"What does this &quot;,/:&quot; operator mean in Python?","<p>I came across a statement similar to this:</p>
+<pre class=""lang-py prettyprint-override""><code>f = lambda x,/: x
+</code></pre>
+<p>What does this <code>,/:</code> or <code>/:</code> operator mean? Is the above identical to the following?</p>
+<pre class=""lang-py prettyprint-override""><code>f = lambda x: x
+</code></pre>
+",,user33117876,5,292,1,python;function;function-parameter,1789431091
+80021191,How to select elements from a list excluding a separate list?,"<p>I'm trying to select items randomly using randint from <code>card_numbers</code> while excluding numbers already selected and in <code>used_cards</code>. The current code I'm trying to use is:</p>
+<pre><code>def random_exclude(*exclude):
+    exclude = set(exclude)
+    randInt = randint(0,51)
+    return random_exclude() if randInt in exclude else randInt
+</code></pre>
+<p>but I keep getting this error:</p>
+<blockquote>
+<p>Unhashable type: 'list'</p>
+</blockquote>
+<p>Any advice or solutions that might work? I call the function later using my list as the parameter.</p>
+",33367573.0,Maldini3,-3,216,3,python,1796844492
+80021102,How to use tox environment templates (with factors) in a pyproject.toml?,"<p><strong>EDIT:</strong> This may be caused by my environment as running the MRE didn't reproduce the issue on a different machine. This is very likely caused by an older version of tox (<a href=""https://search.nixos.org/packages?channel=26.11&amp;query=tox#show=python314Packages.tox"" rel=""nofollow noreferrer"">4.38.1 from nixpkgs</a> vs <a href=""https://pypi.org/project/tox/"" rel=""nofollow noreferrer"">4.68.3 on PyPI</a>).
+The table <code>env_base</code> was added with <a href=""https://tox.wiki/en/stable/changelog.html#release-4-46-0-added"" rel=""nofollow noreferrer"">4.46.0</a>.</p>
+<hr />
+<p>I'm trying to understand how tox environment templates are meant to be used.</p>
+<p>With the following MRE with a <code>pyproject.toml</code> file:</p>
+<pre class=""lang-ini prettyprint-override""><code>[tool.tox]
+env_list = [
+&quot;version&quot;,
+&quot;version_with_template-3.13&quot;,
+&quot;version_with_template-3.14&quot;,
+]
+
+[tool.tox.env.version]
+description = &quot;A simple environment&quot;
+commands = [[&quot;python&quot;, &quot;--version&quot;]]
+
+# [tool.tox.env_run_base]
+# commands = [[&quot;python&quot;, &quot;-c&quot;, &quot;print(\&quot;These are not the envs you're looking for.\&quot;)&quot;]]
+
+[tool.tox.env_base.version_with_template]
+description = &quot;An environment based on a template&quot;
+factors = [[&quot;3.13&quot;, &quot;3.14&quot;]]
+commands = [[&quot;python&quot;, &quot;--version&quot;]]
+</code></pre>
+<p><code>tox</code> won't run the <code>python --version</code> command for environments that are based on the template:</p>
+<pre><code>$ tox
+.pkg: _optional_hooks&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: get_requires_for_build_sdist&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: get_requires_for_build_wheel&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: prepare_metadata_for_build_wheel&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: build_sdist&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+version: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/MREs/tox_env_list/.tox/.tmp/package/38/unknown-0.0.0.tar.gz
+version: commands[0]&gt; python --version
+Python 3.14.10
+version: OK ✔ in 1.94 seconds
+version_with_template-3.13: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/MREs/tox_env_list/.tox/.tmp/package/39/unknown-0.0.0.tar.gz
+version_with_template-3.13: OK ✔ in 1.17 seconds
+version_with_template-3.14: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/MREs/tox_env_list/.tox/.tmp/package/40/unknown-0.0.0.tar.gz
+  version: OK (1.94=setup[1.94]+cmd[0.00] seconds)
+  version_with_template-3.13: OK (1.17 seconds)
+  version_with_template-3.14: OK (1.17 seconds)
+  congratulations :) (4.30 seconds)
+</code></pre>
+<p>But it &quot;works&quot; if I add a <code>tool.tox.env_run_base</code> that contains the same <code>commands</code> field (if I uncomment that table in the provided MRE):</p>
+<pre><code>$ tox
+.pkg: _optional_hooks&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: get_requires_for_build_sdist&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: get_requires_for_build_wheel&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: prepare_metadata_for_build_wheel&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: build_sdist&gt; python /nix/store/1j29hzc1c543gaq2xw5kziaj3ni9134b-python3-3.14.10-env/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+version: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/MREs/tox_env_list/.tox/.tmp/package/50/unknown-0.0.0.tar.gz
+version: commands[0]&gt; python --version
+Python 3.14.10
+version: OK ✔ in 1.96 seconds
+version_with_template-3.13: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/MREs/tox_env_list/.tox/.tmp/package/51/unknown-0.0.0.tar.gz
+version_with_template-3.13: commands[0]&gt; python -c 'print(&quot;These are not the envs you'&quot;'&quot;'re looking for.&quot;)'
+These are not the envs you're looking for.
+version_with_template-3.13: OK ✔ in 1.2 seconds
+version_with_template-3.14: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/MREs/tox_env_list/.tox/.tmp/package/52/unknown-0.0.0.tar.gz
+version_with_template-3.14: commands[0]&gt; python -c 'print(&quot;These are not the envs you'&quot;'&quot;'re looking for.&quot;)'
+These are not the envs you're looking for.
+  version: OK (1.96=setup[1.96]+cmd[0.00] seconds)
+  version_with_template-3.13: OK (1.20=setup[1.19]+cmd[0.01] seconds)
+  version_with_template-3.14: OK (1.24=setup[1.23]+cmd[0.01] seconds)
+  congratulations :) (4.42 seconds)
+</code></pre>
+<p>Note the <em>&quot;These are not the envs you're looking for.&quot;</em> in the output: here, a command is executed (but it's the one defined in <code>tool.tox.env_run_base</code> table).</p>
+<p>The lack of descriptions displayed by <code>tox list</code> also hints me that the <code>version_with_template-3.XX</code> environments weren't even created using that template:</p>
+<pre><code>$ tox list
+default environments:
+version                    -&gt; A simple environment
+version_with_template-3.13 -&gt; [no description]
+version_with_template-3.14 -&gt; [no description]
+</code></pre>
+<ul>
+<li>Are the <code>version_with_template-{3.13,3.14}</code> environments really not created using the template?</li>
+<li>If so, why? The <a href=""https://tox.wiki/en/latest/reference/config.html#generative-section-names"" rel=""nofollow noreferrer"">documentation</a> shows how to use &quot;env_base templates&quot; with the TOML syntax. Am I right to assume that it should therefore also work in a <code>pyproject.toml</code> under the <code>[tool.tox.env_base]</code> table?</li>
+<li>If it's possible, how could I solve this to make several environments using the <code>tool.tox.env_base.&lt;template_name&gt;</code> table?</li>
+<li>Will I need something else to make an environment use the Python interpreter with the version matching the environment's factor?</li>
+</ul>
+<hr />
+<h1>Addendum:</h1>
+<p>I noted with this second MRE that adding a factor (a dash-separated segment in the environment name) seems to prevent the environment from running as I expect it to run:</p>
+<pre><code>[tool.tox]
+minversion = &quot;4&quot;
+env_list = [&quot;foo&quot;, &quot;bar-3.14&quot;]
+
+[tool.tox.env.foo]
+commands = [[&quot;python&quot;, &quot;-c&quot;, &quot;print(\&quot;Foo!\&quot;)&quot;]]
+
+[tool.tox.env.bar-3.14]
+commands = [[&quot;python&quot;, &quot;-c&quot;, &quot;print(\&quot;Bar!\&quot;)&quot;]]
+</code></pre>
+<pre><code>$ tox
+tox
+.pkg: _optional_hooks&gt; python /home/vmonteco/.pyenv/versions/DSLR/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: get_requires_for_build_sdist&gt; python /home/vmonteco/.pyenv/versions/DSLR/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: get_requires_for_build_wheel&gt; python /home/vmonteco/.pyenv/versions/DSLR/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: prepare_metadata_for_build_wheel&gt; python /home/vmonteco/.pyenv/versions/DSLR/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+.pkg: build_sdist&gt; python /home/vmonteco/.pyenv/versions/DSLR/lib/python3.14/site-packages/pyproject_api/_backend.py True setuptools.build_meta __legacy__
+foo: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/Code/MREs/MRE_tox/.tox/.tmp/package/7/unknown-0.0.0.tar.gz
+foo: commands[0]&gt; python -c 'print(&quot;Foo!&quot;)'
+Foo!
+foo: OK ✔ in 1.78 seconds
+bar-3.14: install_package&gt; python -I -m pip install --force-reinstall --no-deps /home/vmonteco/Code/MREs/MRE_tox/.tox/.tmp/package/8/unknown-0.0.0.tar.gz
+  foo: OK (1.78=setup[1.77]+cmd[0.01] seconds)
+  bar-3.14: OK (0.82 seconds)
+  congratulations :) (2.62 seconds)
+</code></pre>
+",3156085.0,vmonteco,4,154,1,python;tox;pyproject.toml,1796815567
+80022266,Detecting AI-generated images extracted from PDFs in a Django REST API (pixel forensics + C2PA/EXIF + conditional VLM fallback),"<p>I am building a standalone <strong>Django 6 + DRF</strong> API to classify uploaded images (<code>JPEG</code>, <code>PNG</code>, <code>WEBP</code>) into <code>AI_GENERATED</code>, <code>AI_EDITED</code>, <code>REAL</code>, or <code>INCONCLUSIVE</code>.</p>
+<h4><strong>The Core Real-World Problem</strong></h4>
+<p>Our client frequently sends <strong>images that were embedded in PDFs and extracted/exported as <code>.webp</code> or <code>.jpg</code></strong> (around <code>1024 px</code> wide). Many of these are <strong>AI-generated</strong> (e.g., AI-generated architectural/interior renders), <strong>but our primary pixel-forensics detector scores them as <code>REAL</code> (<code>0.0016</code>–<code>0.0091</code> AI probability)</strong>.</p>
+<p>Why this happens:</p>
+<ol>
+<li><p>Embedding an image in a PDF and extracting it strips <strong>all C2PA Content Credentials and EXIF/XMP metadata</strong>.</p>
+</li>
+<li><p>PDF downscaling + recompression into <code>.webp</code>/<code>.jpg</code> wipes out the high-frequency pixel-level generator traces that pixel classifiers rely on.</p>
+</li>
+<li><p>By contrast, a multimodal VLM easily spots semantic/geometric anomalies in those exact same extracted images (unnatural equipment geometry, synthetic shadowless lighting, smooth CGI-like textures).</p>
+</li>
+</ol>
+<p><em>(Note: Clients only upload the extracted <code>JPEG</code>/<code>PNG</code>/<code>WEBP</code> images to <code>POST /api/detect/</code>—we do not receive the source PDF.)</em></p>
+<hr />
+<h4><strong>Current Architecture (In-Memory, Zero Disk Writes)</strong></h4>
+<ol>
+<li><p><strong>PostgreSQL Verdict Cache:</strong> Keyed by <code>SHA-256</code> + <code>engine_version</code> (hash of model weights mtime/size, thresholds, layer toggles). Perceptual <code>dHash</code> (<code>&lt;= 2</code> Hamming distance) is disabled by default to avoid colliding small inpainted edits with unedited originals.</p>
+</li>
+<li><p><strong>Primary Visual Detector (<code>abacusai/Smaug-AI-Image-Detector</code>):</strong> 439M-param vision model loaded once as a singleton on a <strong>4 GB VRAM GPU (GTX 1650)</strong>.</p>
+<ul>
+<li><p>Protected by <code>threading.Semaphore(1)</code> with a timeout (returns <code>503</code> if busy).</p>
+</li>
+<li><p>Adaptive cropping: runs <code>crops=1</code> (~700 ms) and escalates to <code>crops=3</code> (~1,480 ms) if borderline (<code>0.25–0.75</code>) <strong>or</strong> if the image has no provenance.</p>
+</li>
+<li><p>Checks per-crop divergence (<code>max &gt;= 0.85</code> and <code>min &lt;= 0.25</code>) to catch localized <code>AI_EDITED</code> regions.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Provenance &amp; Metadata (<code>c2pa-python</code> + Pillow):</strong></p>
+<ul>
+<li><p>Verifies C2PA manifests (<code>trainedAlgorithmicMedia</code>, <code>digitalCapture</code>, <code>c2pa.edited</code>).</p>
+</li>
+<li><p>Scans EXIF, PNG text chunks (<code>parameters</code>, <code>workflow</code>), and a bounded 64 KB raw-byte <code>&lt;x:xmpmeta</code> packet for unsigned <code>digitalSourceType</code> claims.</p>
+</li>
+<li><p>Missing metadata is never counted as positive evidence for <code>REAL</code>.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Conditional VLM Fallback (opt-in via <code>?deep=true</code>):</strong></p>
+<ul>
+<li><p>Runs <strong>only</strong> when C2PA and camera EXIF are absent and <code>Smaug</code> returns <code>REAL</code>/<code>INCONCLUSIVE</code>.</p>
+</li>
+<li><p>Sends a downscaled (<code>&lt;= 1024 px</code>) JPEG to an OpenAI-compatible VLM endpoint.</p>
+</li>
+<li><p>A VLM can downgrade a stripped <code>REAL</code> to <code>INCONCLUSIVE</code> (<code>synthetic_render_suspected: true</code>, <code>confidence_level: &quot;low&quot;</code>), but <strong>never</strong> produces <code>AI_GENERATED</code> on its own.</p>
+</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h4><strong>Specific Questions for Advice</strong></h4>
+<ol>
+<li><p><strong>Catching PDF-extracted AI images locally:</strong> Beyond a cloud VLM fallback, are there lightweight <strong>local</strong> models or forensic signals (e.g., frequency/DCT residuals, compression-robust ViT/CLIP detectors, or quantization-table checks) that still catch AI-generated images <em>after</em> PDF downscaling and WebP recompression?</p>
+</li>
+<li><p><strong>4 GB VRAM Concurrency:</strong> Currently I run 1 WSGI worker with 4 threads and serialize GPU forward passes with <code>threading.Semaphore(1)</code>. Would a short <strong>micro-batching queue</strong> (e.g., 30–50 ms window calling <code>model.encode([...])</code>) improve throughput safely on 4 GB VRAM?</p>
+</li>
+<li><p><strong>VLM Fusion Policy:</strong> Right now, when <code>Smaug</code> is <code>0.002</code> and the VLM flags <code>cgi_render</code> (<code>0.95</code>), we return <code>INCONCLUSIVE</code> rather than <code>AI_GENERATED</code> to avoid false positives on legitimate 3D renders. Is <code>INCONCLUSIVE</code> + <code>synthetic_render_suspected: true</code> the right API contract, or how do other production detectors handle this?</p>
+</li>
+<li><p><strong>Cache Safety:</strong> Is <code>(sha256_hash, engine_version)</code> sufficient, or is there a safe way to enable perceptual hashing without false-matching an <code>AI_EDITED</code> copy to its <code>REAL</code> original?</p>
+</li>
+</ol>
+",33369434.0,user33369434,-11,168,0,python;django;django-rest-framework;pytorch;computer-vision,1796887536
+80021185,"Why is None special-cased in type hints, but not Ellipsis or NotImplemented","<p>In Python's typing model, <code>None</code> is given special treatment to be used instead of <code>NoneType</code> in annotations:</p>
+<pre class=""lang-py prettyprint-override""><code>def get_text(valid: bool) -&gt; str | None:
+    return 'hello' if valid else None
+</code></pre>
+<p>From <a href=""https://typing.python.org/en/latest/spec/special-types.html#none"" rel=""nofollow noreferrer"">the docs</a>:</p>
+<blockquote>
+<p>When used in a type hint, the expression <code>None</code> is considered equivalent to <code>type(None)</code>.</p>
+</blockquote>
+<p>The reasons behind this design choice, from <a href=""https://stackoverflow.com/a/61132688/32863643"">this answer</a>, are:</p>
+<ul>
+<li><p>Writing <code>def func(x: None) -&gt; None</code> is more concise than <code>def func(x: NoneType) -&gt; NoneType</code></p>
+</li>
+<li><p>Since <code>NoneType</code> has exactly one instance <code>None</code>, using <code>None</code> as a type shorthand is unambiguous.</p>
+</li>
+<li><p>It's consistent with other short type hints like <code>Any</code>, <code>Self</code>, <code>Never</code>; none of which have an explicit <code>-Type</code> suffix.</p>
+</li>
+</ul>
+<p>Note that these reasons are equally valid for Python's other builtin singletons (aside from <code>True</code> and <code>False</code>), which are:</p>
+<ul>
+<li><p><code>Ellipsis</code>, of type <code>types.EllipsisType</code></p>
+</li>
+<li><p><code>NotImplemented</code>, of type <code>types.NotImplementedType</code></p>
+</li>
+</ul>
+<p>However, these are not special-cased, meaning they cannot be used in annotations. Instead, their respective types must be used:</p>
+<pre class=""lang-py prettyprint-override""><code>from types import EllipsisType, NotImplementedType
+
+def foo(x: int | EllipsisType = ...): pass
+
+def bar() -&gt; int | NotImplementedType: pass
+</code></pre>
+<p>Why does the typing system special-case <code>None</code>, but not <code>Ellipsis</code> or <code>NotImplemented</code>?</p>
+",32863643.0,JadenV15,0,202,3,python;python-typing,1796842642

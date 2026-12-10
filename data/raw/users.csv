@@ -1,112 +1,116 @@
-user_id,display_name,reputation
-18300,Alex. S.,148504
-51518,Devoted,185111
-9951,Bite code,602079
-15616,spence91,80869
-3207,Carl Meyer,127641
-17085,freshWoWer,64759
-13055,Parand,107138
-51816,Joan Venge,334937
-110527,Emma,56021
-4766,Daryl Spitzer,151362
-24039,Simon,81411
-25680,Eugene M,49315
-1212392,TopChef,46051
-245549,Roman,132550
-46646,user46646,160945
-17693,Matt,89117
-198633,inspectorG4dget,114974
-42974,Mat,87710
-2239,Tomas Sedovic,44803
-165495,Casebash,120331
-458429,szli,39429
-90777,lfaraone,50892
-39677,Blankman,269014
-854002,Zygimantas,35891
-78374,Stefano Borini,145428
-2572,Todd,36410
-601738,Amit Yadav,35906
-385652,duhhunjonn,45735
-541136,Aaron Hall,402445
-5190,Vinko Vrsalovic,343120
-19082,Mike Hordecki,98401
-25050,Mr Fooz,112616
-309308,Michael Mrozek,177335
-95810,Alex Martelli,890369
-1199,Blair Conrad,244528
-141555,sberry,132816
-15682,rslite,85642
-893,Greg Hewgill,1008159
-190597,unutbu,888793
-346573,pycruft,69485
-1941213,Alex Coventry,71333
-11465,David Cournapeau,81316
-2603,Aaron Maenpaa,123838
-1426056,waitingkuo,94680
-5536,Paul Stephenson,69880
-42346,mechanical_meat,170982
-21886,RichieHindle,284328
-12682,Swati,53527
-64633,Rod,56851
-16417,Paolo Bergantino,490482
-1057,Harley Holcombe,184032
-1694,Eli Courtwright,195565
-122683,moshez,38005
-17624,Thomas Wouters,134496
-720,Peter Hoffmann,59302
-7136,PierreBdR,43621
-293929,adamk,47306
-28409,user28409,40370
-4909087,coldspeed95,407715
-115845,Shawn Chin,87702
-9530,Adam Rosenfield,403510
-2901002,jezrael,869157
-39057,Loki,31288
-43927,rob,37975
-2900,Thomas Vander Stichele,36669
-6464947,PythonProgrammi,23663
-832230,Asclepius,65193
-43089,Kenan Banks,213138
-117261,caritos,14112
-731963,Yugal Jindle,46006
-15625,bortzmeyer,35919
-51071,Sean James,12459
-1785,Landon Kuhn,79121
-11596,unmounted,34738
-149392,sepp2k,372328
-390989,eldarerathis,36451
-51051,Jeff Shannon,10213
-353337,Nico Schl&#246;mer,60033
-15274,pi.,21662
-215086,Paul,18657
-1192220,ParaMeterz,9985
-14343,Ned Batchelder,379160
-2336654,piRSquared,296006
-742,Lorin Hochstein,59740
-2147,Jason Baker,200937
-5230702,Anand Tripathi,16555
-188,Matthew Schinckel,35769
-27426,Hans Nowak,7936
-1971805,TerryA,60294
-2147440,Nathan Gould,8333
-711085,ninjagecko,91693
-62596,Heikki Toivonen,31158
-3844376,viddik13,6148
-2611,ars,124328
-20713,ephemient,207184
-4674856,flycee,12936
-4872,Ray,194126
-14648,Jerub,42892
-8458,Douglas Mayle,21915
-580592,David M. Perlman,5150
-29903,James Brady,27610
-9188,EmmEff,7951
-3002,dF.,76245
-1150543,lgriffiths,3985
-230264,Simon Klee,7547
-6445,benefactual,7180
-955014,imolit,8440
-15055,Claudiu,231281
-296974,glglgl,91769
-1531346,Daniel,3456
-4788546,CristiFati,41708
+user_id,display_name,reputation,user_type
+11208371,yumlusoft,77,registered
+13752841,Eric Wohnlich,41,registered
+277021,Cyprian,9441,registered
+14308452,MILANDEEP SINGH,1,registered
+13201331,Someone,241,registered
+4924577,Rishikesh gupta,19,registered
+267719,daveoncode,19818,registered
+2865368,Jonathan Lam,1294,registered
+17649464,Silikazi,576,registered
+1117766,varantir,6904,registered
+31513775,VivianHeart,31,registered
+33367043,CHARAN,13,registered
+32863643,JadenV15,3792,registered
+19633402,Chelsea-Fox,21,registered
+2411063,SalientGreen,5531,registered
+213216,user7289,34696,registered
+5066010,yome,3193,registered
+311564,xor,649,registered
+42636,pistacchio,59453,registered
+33367415,kawa,19,registered
+465159,Ant,5524,registered
+22257076,&#193;lvaro Castro Garc&#237;a,1,registered
+32904734,Milad,1,registered
+33367573,Maldini3,11,registered
+3156085,vmonteco,15975,registered
+33369434,user33369434,1,registered
+7867968,C.Nivs,13327,registered
+7355741,fmw42,54655,registered
+10042411,Vinay Verma,1108,registered
+23315868,pickles,1,registered
+14645835,narayana vamsee Kolluru,71,registered
+1023102,user1023102,289,registered
+23215085,Santi Parraguez,19,registered
+134204,Panagiotis Kanavos,136696,registered
+14972148,Good Pen,895,registered
+4088541,Casey Clements,461,registered
+7023590,MarianD,14439,registered
+1800893,patricia,1103,registered
+10008173,David Maze,167813,registered
+21294350,An5Drama,783,registered
+35812,Chris Charley,6695,registered
+364696,ShadowRanger,158776,registered
+9407941,dROOOze,4768,registered
+108205,jsbueno,115880,registered
+4541045,ti7,20747,registered
+2823719,Booboo,47179,registered
+471441,jonny,4773,registered
+6461462,M--,37645,registered
+560327,Christian Jensen,415,registered
+1908192,Velda,615,registered
+529256,Craig,2412,registered
+814297,Andrey Starodubtsev,5412,registered
+11585449,None,592,registered
+10629841,leminhnguyen,1764,registered
+1462220,David Wurtz,4428,registered
+648265,ivan_pozdeev,36831,registered
+14429896,NelliaS,59,registered
+17562171,Marek Grzesiak,112,registered
+4960855,EliadL,7328,registered
+5486439,M.Ahmadkhani,484,registered
+2925732,V. Gamula,5701,registered
+10772594,Brad Clay,1,registered
+2236185,Oren,5549,registered
+1612318,Rotareti,54875,registered
+3454146,Anton,302,registered
+18736053,Ankush Rathour,505,registered
+12892305,Manute,103,registered
+7687666,buymeacoffee,22833,registered
+9541724,Blomex,567,registered
+8656360,IPhysResearch,129,registered
+5324443,Hebron Watson,509,registered
+1943525,nvd,3469,registered
+5140264,DomDev,558,registered
+13910122,Ayush,594,registered
+8753807,Josja,141,registered
+3512680,user3512680,467,registered
+4324432,Anil Kumar,445,registered
+9247942,Ashu007,795,registered
+11718703,San,13,registered
+2199958,Viktor Kerkez,46912,registered
+3463297,rishi jain,1638,registered
+12729618,Uday Kiran,739,registered
+4117624,scrx2,2312,registered
+14053391,Turun,853,registered
+10375049,Marco Cerliani,22129,registered
+541136,Aaron Hall,402507,moderator
+8074342,thierno,934,registered
+1161591,dappiu,996,registered
+5405967,MarredCheese,21443,registered
+2340065,Zichen Wang,1374,registered
+11915377,Avi Gabrielle Pansensoy,3,unregistered
+3744868,lorenzori,747,registered
+1396649,deargle,527,registered
+3940406,Abhishake Gupta,3090,registered
+5091570,Yanni Cao,660,registered
+9802221,Lalmi Mohammed Issam,148,registered
+2901002,jezrael,869187,registered
+10184884,Pavan Purohit,17,registered
+8580040,kuldeep725,19,registered
+2429333,pbn,2746,registered
+9224311,Carlos Bazaga,131,registered
+4550431,Krzysztof Dziuba,591,registered
+1713078,Bachsau,1340,registered
+1255969,Ozbolt,131,registered
+5630544,Shakti Tokas,61,registered
+142416,Mario C&#233;sar,3755,registered
+54557,markmuetz,9684,registered
+249341,Hooked,89098,registered
+564538,Phillip Cloud,25912,registered
+575365,Raz,8053,registered
+1249785,S James S Stapleton,113,registered
+908494,abarnert,368898,registered
+242587,stmi,848,registered
+287586,dan04,92551,registered
+104349,Daniel Roseman,602218,registered

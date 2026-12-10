@@ -1,98 +1,93 @@
 answer_id,question_id,answer_user_id,answer_user_name,question_user_id,blooms_level,question_user_name
-231855,231767,9951,Bite code,18300,Applying,Alex. S.
-26853961,38987,541136,Aaron Hall,3207,Applying,Carl Meyer
-394814,394809,5190,Vinko Vrsalovic,51518,Applying,Devoted
-522578,522563,19082,Mike Hordecki,51816,Applying,Joan Venge
-419185,419163,25050,Mr Fooz,51518,Applying,Devoted
-3437070,3437059,309308,Michael Mrozek,39677,Applying,Blankman
-952952,952914,95810,Alex Martelli,110527,Remembering,Emma
-273227,273192,1199,Blair Conrad,13055,Applying,Parand
-3294899,3294889,141555,sberry,1212392,Applying,TopChef
-82852,82831,15682,rslite,15616,Applying,spence91
-509295,509211,893,Greg Hewgill,24039,Applying,Simon
-17071908,17071871,190597,unutbu,458429,Applying,szli
-3207973,3207219,346573,pycruft,385652,Remembering,duhhunjonn
-176921,176918,1941213,Alex Coventry,25680,Remembering,Eugene M
-89243,89228,11465,David Cournapeau,17085,Applying,freshWoWer
-606199,606191,2603,Aaron Maenpaa,2239,Applying,Tomas Sedovic
-16476974,16476924,1426056,waitingkuo,245549,Applying,Roman
-423596,423379,5536,Paul Stephenson,46646,Applying,user46646
-6470452,6470428,42346,mechanical_meat,198633,Applying,inspectorG4dget
-6996628,6996603,21886,RichieHindle,854002,Applying,Zygimantas
-123212,123198,12682,Swati,17693,Applying,Matt
-4907053,4906977,64633,Rod,601738,Applying,Amit Yadav
-1024851,1024847,16417,Paolo Bergantino,90777,Applying,lfaraone
-415519,415511,1057,Harley Holcombe,46646,Applying,user46646
-1669524,136097,190597,unutbu,4766,Applying,Daryl Spitzer
-92395,89228,1694,Eli Courtwright,17085,Applying,freshWoWer
-2626364,1436703,122683,moshez,165495,Applying,Casebash
-100146,100003,17624,Thomas Wouters,9951,Applying,Bite code
-36908,36901,720,Peter Hoffmann,2572,Applying,Todd
-82846,82831,7136,PierreBdR,15616,Applying,spence91
-3215392,3207219,293929,adamk,385652,Remembering,duhhunjonn
-237028,231767,28409,user28409,18300,Applying,Alex. S.
-55557758,16476924,4909087,coldspeed95,245549,Applying,Roman
-953097,952914,115845,Shawn Chin,110527,Remembering,Emma
-419189,419163,9530,Adam Rosenfield,51518,Applying,Devoted
-30359308,123198,2901002,jezrael,17693,Applying,Matt
-448279,448271,39057,Loki,42974,Applying,Mat
-1145781,1132941,43927,rob,78374,Applying,Stefano Borini
-38990,38987,2900,Thomas Vander Stichele,3207,Applying,Carl Meyer
-41447012,3207219,6464947,PythonProgrammi,385652,Remembering,duhhunjonn
-14364249,273192,832230,Asclepius,13055,Applying,Parand
-952946,952914,43089,Kenan Banks,110527,Remembering,Emma
-28072982,522563,541136,Aaron Hall,51816,Applying,Joan Venge
-4116384,448271,117261,caritos,42974,Applying,Mat
-8381589,1024847,731963,Yugal Jindle,90777,Applying,lfaraone
-84173,82831,15625,bortzmeyer,15616,Applying,spence91
-415525,415511,51071,Sean James,46646,Applying,user46646
-470376,394809,1785,Landon Kuhn,51518,Applying,Devoted
-123238,123198,11596,unmounted,17693,Applying,Matt
-3207254,3207219,149392,sepp2k,385652,Remembering,duhhunjonn
-136138,136097,17624,Thomas Wouters,4766,Applying,Daryl Spitzer
-3437068,3437059,390989,eldarerathis,39677,Applying,Blankman
-423668,423379,51051,Jeff Shannon,46646,Applying,user46646
-45323085,952914,353337,Nico Schl&#246;mer,110527,Remembering,Emma
-419986,419163,15274,pi.,51518,Applying,Devoted
-82836,82831,215086,Paul,15616,Applying,spence91
-14229023,415511,1192220,ParaMeterz,46646,Applying,user46646
-1438297,1436703,14343,Ned Batchelder,165495,Applying,Casebash
-46165056,17071871,2336654,piRSquared,458429,Applying,szli
-36926,36901,742,Lorin Hochstein,2572,Applying,Todd
-231801,231767,2147,Jason Baker,18300,Applying,Alex. S.
-42641792,6996603,5230702,Anand Tripathi,854002,Applying,Zygimantas
-39437,38987,188,Matthew Schinckel,3207,Applying,Carl Meyer
-509297,509211,27426,Hans Nowak,24039,Applying,Simon
-17202481,176918,1971805,TerryA,25680,Remembering,Eugene M
-18979314,448271,2147440,Nathan Gould,42974,Applying,Mat
-6400990,231767,711085,ninjagecko,18300,Applying,Alex. S.
-5032238,273192,62596,Heikki Toivonen,13055,Applying,Parand
-20158605,419163,541136,Aaron Hall,51518,Applying,Devoted
-31042491,231767,541136,Aaron Hall,18300,Applying,Alex. S.
-41022840,16476924,3844376,viddik13,245549,Applying,Roman
-27138045,3437059,541136,Aaron Hall,39677,Applying,Blankman
-3295295,3294889,2611,ars,1212392,Applying,TopChef
-509377,509211,20713,ephemient,24039,Applying,Simon
-1436756,1436703,95810,Alex Martelli,165495,Applying,Casebash
-28576383,415511,541136,Aaron Hall,46646,Applying,user46646
-24338247,6470428,541136,Aaron Hall,198633,Applying,inspectorG4dget
-29509611,448271,4674856,flycee,42974,Applying,Mat
-5877368,415511,4872,Ray,46646,Applying,user46646
-100037,100003,14648,Jerub,9951,Applying,Bite code
-231778,231767,8458,Douglas Mayle,18300,Applying,Alex. S.
-4729334,509211,580592,David M. Perlman,24039,Applying,Simon
-394887,394809,29903,James Brady,51518,Applying,Devoted
-95246,89228,9188,EmmEff,17085,Applying,freshWoWer
-8876254,82831,731963,Yugal Jindle,15616,Applying,spence91
-606205,606191,3002,dF.,2239,Applying,Tomas Sedovic
-11447648,4906977,1150543,lgriffiths,601738,Applying,Amit Yadav
-2919360,394809,230264,Simon Klee,51518,Applying,Devoted
-82841,82831,6445,benefactual,15616,Applying,spence91
-31296878,17071871,955014,imolit,458429,Applying,szli
-952943,952914,893,Greg Hewgill,110527,Remembering,Emma
-1133013,1132941,1694,Eli Courtwright,78374,Applying,Stefano Borini
-232853,231767,15055,Claudiu,18300,Applying,Alex. S.
-11416002,1132941,296974,glglgl,78374,Applying,Stefano Borini
-14404292,231767,1531346,Daniel,18300,Applying,Alex. S.
-44661513,82831,4788546,CristiFati,15616,Applying,spence91
-24713353,509211,541136,Aaron Hall,24039,Applying,Simon
+80022401,79992054,7867968,C.Nivs,13752841,Applying,Eric Wohnlich
+80022397,71489312,7355741,fmw42,277021,Applying,Cyprian
+77673372,65174778,10042411,Vinay Verma,14308452,Applying,MILANDEEP SINGH
+77911525,65174778,23315868,pickles,14308452,Applying,MILANDEEP SINGH
+65174809,65174778,14645835,narayana vamsee Kolluru,14308452,Applying,MILANDEEP SINGH
+80022383,35640726,1023102,user1023102,267719,Applying,daveoncode
+80022365,20618804,23215085,Santi Parraguez,1117766,Applying,varantir
+80022338,80022327,134204,Panagiotis Kanavos,19633402,Applying,Chelsea-Fox
+69941306,28991015,14972148,Good Pen,2411063,Applying,SalientGreen
+61959823,18618288,4088541,Casey Clements,213216,Applying,user7289
+60273382,38067704,7023590,MarianD,5066010,Applying,yome
+39751708,2884509,1800893,patricia,42636,Applying,pistacchio
+80021180,80021167,10008173,David Maze,33367415,Evaluating,kawa
+80022268,4838994,21294350,An5Drama,465159,Applying,Ant
+80021209,80021191,10008173,David Maze,33367573,Applying,Maldini3
+80021202,80021191,35812,Chris Charley,33367573,Applying,Maldini3
+80021189,80021185,364696,ShadowRanger,32863643,Creating,JadenV15
+80022224,80021185,9407941,dROOOze,32863643,Creating,JadenV15
+80021193,80021191,108205,jsbueno,33367573,Applying,Maldini3
+80021190,80021185,4541045,ti7,32863643,Creating,JadenV15
+80021175,80021167,2823719,Booboo,33367415,Evaluating,kawa
+80017524,80017292,32863643,JadenV15,31513775,Applying,VivianHeart
+39517077,13773861,471441,jonny,311564,Applying,xor
+79992064,79992054,6461462,M--,13752841,Applying,Eric Wohnlich
+79806648,28991015,560327,Christian Jensen,2411063,Applying,SalientGreen
+79768418,28991015,1908192,Velda,2411063,Applying,SalientGreen
+49449380,28991015,529256,Craig,2411063,Applying,SalientGreen
+74085650,28991015,814297,Andrey Starodubtsev,2411063,Applying,SalientGreen
+79449331,28991015,11585449,,2411063,Applying,SalientGreen
+60954832,28991015,10629841,leminhnguyen,2411063,Applying,SalientGreen
+20642478,20618804,1462220,David Wurtz,1117766,Applying,varantir
+46822695,28991015,648265,ivan_pozdeev,2411063,Applying,SalientGreen
+77692519,28991015,14429896,NelliaS,2411063,Applying,SalientGreen
+77592321,38067704,17562171,Marek Grzesiak,5066010,Applying,yome
+77076001,18618288,4960855,EliadL,213216,Applying,user7289
+76723992,28991015,5486439,M.Ahmadkhani,2411063,Applying,SalientGreen
+30659970,28991015,2925732,V. Gamula,2411063,Applying,SalientGreen
+74362644,35640726,10772594,Brad Clay,267719,Applying,daveoncode
+73991730,20618804,2236185,Oren,1117766,Applying,varantir
+57415054,28991015,1612318,Rotareti,2411063,Applying,SalientGreen
+57452573,35640726,3454146,Anton,267719,Applying,daveoncode
+71781491,18618288,18736053,Ankush Rathour,213216,Applying,user7289
+72507195,20618804,12892305,Manute,1117766,Applying,varantir
+70902300,70888007,7687666,buymeacoffee,11208371,Applying,yumlusoft
+70623120,35640726,9541724,Blomex,267719,Applying,daveoncode
+50617444,20618804,8656360,IPhysResearch,1117766,Applying,varantir
+69993649,28991015,5324443,Hebron Watson,2411063,Applying,SalientGreen
+69653654,28991015,1943525,nvd,2411063,Applying,SalientGreen
+69198718,55131894,5140264,DomDev,2865368,Applying,Jonathan Lam
+69191696,28991015,13910122,Ayush,2411063,Applying,SalientGreen
+68533912,20618804,8753807,Josja,1117766,Applying,varantir
+53641815,38067704,3512680,user3512680,5066010,Applying,yome
+64630767,38067704,4324432,Anil Kumar,5066010,Applying,yome
+57345046,38067704,9247942,Ashu007,5066010,Applying,yome
+56821425,38067704,11718703,San,5066010,Applying,yome
+18618587,18618288,2199958,Viktor Kerkez,213216,Applying,user7289
+56592671,38067704,3463297,rishi jain,5066010,Applying,yome
+66030842,2884509,12729618,Uday Kiran,42636,Applying,pistacchio
+26337730,20618804,4117624,scrx2,1117766,Applying,varantir
+63458548,20618804,14053391,Turun,1117766,Applying,varantir
+63560154,20618804,10375049,Marco Cerliani,1117766,Applying,varantir
+41386937,28991015,541136,Aaron Hall,2411063,Applying,SalientGreen
+58837642,28991015,8074342,thierno,2411063,Applying,SalientGreen
+58697109,35640726,1161591,dappiu,267719,Applying,daveoncode
+57898887,35640726,5405967,MarredCheese,267719,Applying,daveoncode
+26127651,20618804,2340065,Zichen Wang,1117766,Applying,varantir
+57454330,28991015,11915377,Avi Gabrielle Pansensoy,2411063,Applying,SalientGreen
+56757368,35640726,3744868,lorenzori,267719,Applying,daveoncode
+49325708,35640726,1396649,deargle,267719,Applying,daveoncode
+56165314,28991015,3940406,Abhishake Gupta,2411063,Applying,SalientGreen
+55169443,38067704,5091570,Yanni Cao,5066010,Applying,yome
+54608860,2884509,9802221,Lalmi Mohammed Issam,42636,Applying,pistacchio
+38067805,38067704,2901002,jezrael,5066010,Applying,yome
+53336054,20618804,10184884,Pavan Purohit,1117766,Applying,varantir
+53263705,4838994,8580040,kuldeep725,465159,Applying,Ant
+53087423,35640726,2429333,pbn,267719,Applying,daveoncode
+48281845,28991015,9224311,Carlos Bazaga,2411063,Applying,SalientGreen
+52661581,2884509,4550431,Krzysztof Dziuba,42636,Applying,pistacchio
+48244930,28991015,1713078,Bachsau,2411063,Applying,SalientGreen
+39378244,4838994,1255969,Ozbolt,465159,Applying,Ant
+35438342,32862169,5630544,Shakti Tokas,4924577,Remembering,Rishikesh gupta
+34428304,2884509,142416,Mario C&#233;sar,42636,Applying,pistacchio
+20619392,20618804,54557,markmuetz,1117766,Applying,varantir
+20619164,20618804,249341,Hooked,1117766,Applying,varantir
+18618992,18618288,564538,Phillip Cloud,213216,Applying,user7289
+15082690,2884509,575365,Raz,42636,Applying,pistacchio
+13807114,4838994,1249785,S James S Stapleton,465159,Applying,Ant
+13773913,13773861,908494,abarnert,311564,Applying,xor
+4842624,4838994,242587,stmi,465159,Applying,Ant
+4839134,4838994,242587,stmi,465159,Applying,Ant
+4839072,4838994,287586,dan04,465159,Applying,Ant
+2884803,2884509,104349,Daniel Roseman,42636,Applying,pistacchio
