@@ -46,7 +46,7 @@ def plot_overall_network(graph, output_path="visualizations/overall_network.png"
     ]
     ax.legend(handles=legend_elements, loc="upper left", frameon=True, fontsize=8.5, framealpha=0.92)
 
-    ax.set_title("StackOverflow User Knowledge Network (Filtered Top-20 Active Users)\nDirected Edges: Answerer $\\rightarrow$ Asker",
+    ax.set_title("StackOverflow User Knowledge Network\nDirected Edges: Answerer $\\rightarrow$ Asker",
                  fontsize=13, fontweight="bold", pad=15)
     ax.axis("off")
 
